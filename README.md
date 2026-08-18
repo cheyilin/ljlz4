@@ -1,8 +1,12 @@
+
+
 # ljlz4
 
 [![ci-dev](https://github.com/CheyiLin/ljlz4/actions/workflows/ci-dev.yml/badge.svg)](https://github.com/CheyiLin/ljlz4/actions/workflows/ci-dev.yml)
 
 LZ4 library for LuaJIT (FFI Binding)
+
+Requires the `liblz4` shared library to be installed.
 
 ## Compatibility
 
